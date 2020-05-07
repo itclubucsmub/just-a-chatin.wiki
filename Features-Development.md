@@ -1,4 +1,4 @@
-# Feature Development
+# Features
 
 - [ ] Chat with other anonymous user
 - [ ] Add interest gender selection

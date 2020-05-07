@@ -4,7 +4,7 @@
 
 ## Development
 
-[Features](/itclubucsmub/just-a-chatin/wiki/Features-Development)
+Read [here](/itclubucsmub/just-a-chatin/wiki/Development).
 
 ## Risk of app
 
